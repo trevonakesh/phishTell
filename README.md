@@ -25,7 +25,7 @@ HIGH RISK  (score 75/100)
 
 - **Private.** Everything runs on your computer. Links are never opened or sent anywhere.
 - **Explains itself.** Every warning says what is wrong and how much it counts.
-- **No dependencies.** It only needs Python 3.9 or newer.
+- **No dependencies.** It only needs Python 3.10 or newer.
 
 ## Use it
 

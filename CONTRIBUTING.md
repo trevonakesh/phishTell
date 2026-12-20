@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping! You need Git and Python 3.9 or newer, and nothing else.
+Thanks for helping! You need Git and Python 3.10 or newer, and nothing else.
 
 ## Making a change
 
