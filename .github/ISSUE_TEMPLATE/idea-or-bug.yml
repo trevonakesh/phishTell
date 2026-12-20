@@ -1,0 +1,10 @@
+name: Idea or other bug
+description: Suggest an improvement or report something else that is broken.
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: What would you like to change, or what went wrong?
+      description: For bugs, include the command you ran, what it printed, and your Python version.
+    validations:
+      required: true

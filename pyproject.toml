@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phishtell"
+description = "Check links for phishing warning signs, explained in plain English, without opening them."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["phishing", "security", "url", "links", "cli"]
+dynamic = ["version"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/trevonakesh/phishTell"
+Issues = "https://github.com/trevonakesh/phishTell/issues"
+
+[project.scripts]
+phishtell = "phishtell.cli:main"
+
+[tool.setuptools]
+packages = ["phishtell"]
+
+[tool.setuptools.dynamic]
+version = { attr = "phishtell.__version__" }

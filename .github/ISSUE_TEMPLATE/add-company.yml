@@ -1,0 +1,18 @@
+name: Add a company
+description: Suggest a company that scammers imitate.
+labels: ["enhancement"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Company name
+    validations:
+      required: true
+  - type: textarea
+    id: domains
+    attributes:
+      label: Its real websites
+      description: List every domain it really uses, so honest links are not flagged.
+      placeholder: example.com, example.co.uk
+    validations:
+      required: true
